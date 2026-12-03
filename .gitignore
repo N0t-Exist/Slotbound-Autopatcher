@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.idea/
+.vscode/
+output/
+*.exe
+*.dll
+*.dat
+PATCHES.txt
+PATCHES.json
